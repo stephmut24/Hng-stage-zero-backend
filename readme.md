@@ -112,12 +112,12 @@ The API includes robust error handling:
 
 The application is deployed on **Railway** and automatically deploys from the main branch.
 
-**Deployment URL:** `https://hng-stage-zero-backend-production.up.railway.app`
+**Deployment URL:** `https://hng-stage-zero-backend.onrender.com`
 
 ### Deploy Your Own
 
 1. Fork this repository
-2. Create a [Railway](https://railway.app) account
+2. Create a [Railway](https://render.app) account
 3. Create a new project from your GitHub repo
 4. Railway will automatically detect and deploy the Node.js app
 5. Generate a domain in Railway settings
@@ -139,7 +139,7 @@ hng-stage-zero-backend/
 **Manual Testing:**
 ```bash
 # Test the profile endpoint
-curl https://hng-stage-zero-backend-production.up.railway.app/me
+curl https://hng-stage-zero-backend.onrender.com/me
 
 # Expected: JSON response with status, user info, timestamp, and cat fact
 ```
